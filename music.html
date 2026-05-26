@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="music.css">
+</head>
+
+<body>
+
+    <div class="player">
+        <img id="cover" src="https://i.ibb.co/6t7G0Yr/music.jpg" alt="Cover">
+        <div class="song-title" id="title">Sample Song</div>
+        <div class="artist" id="artist">Unknown Artist</div>
+
+        <input type="range" id="progress" value="0">
+        <div class="time">
+            <span id="current">0:00</span>
+            <span id="duration">0:00</span>
+        </div>
+
+        <div class="controls">
+            <button id="prev">⏮️</button>
+            <button id="play">▶️</button>
+            <button id="next">⏭️</button>
+        </div>
+    </div>
+
+    <audio id="audio"></audio>
+
+    <script src="music.js"></script>
+</body>
+
+</html>
